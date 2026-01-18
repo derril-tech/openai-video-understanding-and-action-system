@@ -1,8 +1,6 @@
 # 🎬 Video Intelligence
 **AI-Driven Video Understanding & Exploration Platform**
 
-🌐 **[View Live Application](https://openai-video-understanding-and-acti.vercel.app)**
-
 > **Transform video content into searchable, explorable knowledge. Upload a video, and watch as AI segments scenes, extracts key moments, and enables natural language search across temporal content—all in real-time.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -250,8 +248,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[Live Demo](https://openai-video-understanding-and-acti.vercel.app) • [Report Bug](https://github.com/your-username/openai-video-understanding-and-action-system-/issues) • [Request Feature](https://github.com/your-username/openai-video-understanding-and-action-system-/issues)
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
